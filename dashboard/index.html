@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar: pre-token protocols ranked by implied value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<a class="skip" href="#board">Skip to the board</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <div>
+      <p class="kicker">Token Radar &middot; model radar-2</p>
+      <h1>Pre-token protocols, ranked by what a launch would be worth</h1>
+      <p class="standfirst">Every protocol DefiLlama tracks that records no token yet, scored only from a sealed snapshot of its TVL, growth, age and reach. No names are special-cased; the same formula scores every row.</p>
+    </div>
+    <dl class="masthead-stats" id="masthead-stats"></dl>
+  </div>
+  <nav class="tabs" aria-label="Views">
+    <a href="#/board" data-tab="board">Board</a>
+    <a href="#/live" data-tab="live">Already trading</a>
+    <a href="#/method" data-tab="method">How the model works</a>
+  </nav>
+</header>
+<main id="board" tabindex="-1" aria-busy="true"></main>
+<footer class="colophon">
+  <p>Snapshot: DefiLlama protocols, fetched 14 November 2026. Implied values are a model's estimate from that snapshot alone, not a prediction of any launch, price or airdrop. Nothing here is investment advice; farming any protocol carries smart-contract and market risk.</p>
+</footer>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
